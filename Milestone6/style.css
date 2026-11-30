@@ -95,6 +95,10 @@ article{
     
 }
 
+.extend {
+    width: 100%;
+}
+
 @media (min-width: 700px){
     header{
         

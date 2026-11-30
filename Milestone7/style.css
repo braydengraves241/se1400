@@ -46,7 +46,7 @@ article{
 
     display: grid;
     gap: 0.5rem;
-    
+    width: 100%;
 
 }
 
@@ -93,6 +93,10 @@ article{
     height: 100%;
     aspect-ratio: 51/76;
     
+}
+
+.extend {
+    grid-column: 2/4;
 }
 
 @media (min-width: 700px){
