@@ -47,6 +47,11 @@ article{
     display: grid;
     gap: 0.5rem;
     width: 100%;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
 
 }
 
@@ -97,7 +102,22 @@ article{
 
 .extend {
     grid-column: 2/4;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
 }
+
+.featured{
+    grid-column: 0;
+}
+
+.add{
+    background-color: lightgray;
+    outline: black;
+
+    margin-left: 10px;
+}
+
 
 @media (min-width: 700px){
     header{
