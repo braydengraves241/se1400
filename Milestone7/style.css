@@ -12,12 +12,19 @@ header {
     padding: 0.5rem;
     padding-top: 1.5rem;
 
-    & h1 {
-        font-size: 2rem;
-        
-        padding: 0;
-        margin: 0;
+    & a{
+        & h1 {
+            font-size: 2rem;
+            
+            padding: 0;
+            margin: 0;
+
+            color: #4F2269;
+            
+        }
+        text-decoration: none;
     }
+    
 
     & nav{
         grid-column: -1;
@@ -27,9 +34,25 @@ header {
             font-size: 1.5rem;
             margin-bottom: 0;
             padding-left: 0.3rem;
+            padding-right: 0.3rem;
             border-left: #4F2269 solid 3px;
+            color: #4F2269;
+            text-decoration: none;
+
+            &:hover{
+                background-color: #8677BA;
+                color: #fff;
+            }
+
+            &:active{
+                text-decoration: underline;
+            }
         }
     }
+}
+
+.current{
+    font-weight: bold;
 }
 
 body {
@@ -130,10 +153,12 @@ article{
             grid-column: 2;
         }
         margin-bottom: 0.5rem;
+
+        
     }
     .left-column {
     grid-column: 2;
-}
+    }
 
     .right-column {
         grid-column: 3;
