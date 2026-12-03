@@ -88,6 +88,8 @@ article {
     flex-wrap: nowrap;
     justify-content: space-between;
 
+    text-decoration: none;
+
     & h3 {
         margin: 0;
         margin-bottom: 0.2rem;
@@ -97,6 +99,7 @@ article {
         color: #8677BA;
     }
 }
+
 
 
 
@@ -117,6 +120,8 @@ article {
     aspect-ratio: 51/76;
 
 }
+
+
 
 .extend {
     display: flex;
